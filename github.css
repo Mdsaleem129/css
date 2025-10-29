@@ -1,0 +1,81 @@
+h1{
+    color:aqua
+}
+#login{
+    background-color: black;
+    color:white;
+}
+#signup{
+    background-color: brown;
+    color:white;
+}
+.myclass{
+   background-color: green; 
+   color:white;
+}
+.red{
+    background-color: red;
+    color:white;
+}
+
+li a{
+    background-color:lightcoral;
+    color:black
+}
+.follow{
+    color:green;
+}
+p{
+    color:rgb(214, 214, 34)
+}
+
+input[type="text"]{
+    background-color: blueviolet;
+    color:aliceblue
+
+    
+}
+input[type="text"]:hover{
+    background-color: black;
+}
+
+input[type="password"]{
+    background-color: blueviolet;
+    color:aliceblue
+}
+input[type="password"]:active{
+   background-color: black;
+}
+
+h3{
+    text-transform: uppercase;
+    text-decoration: underline dotted;
+    font-weight: bolder;
+    
+}
+
+input[type="radio"]:checked + label{
+   color:red;
+   font-weight: bold;
+}
+
+div:nth-of-type(1n){
+    background-color: blueviolet;
+}
+
+h1::first-letter{
+    color:black
+}
+p::first-line{
+    color:black
+}
+p::selection{
+    background-color: rgb(136, 199, 42);
+}
+
+h3{
+    background-color: blue;
+}
+h3{
+    background-color: aqua;
+}
